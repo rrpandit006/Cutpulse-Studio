@@ -1,0 +1,6 @@
+{
+  "name": "CutPulse Studio",
+  "description": "Professional lyrical video generator with custom neon glow, glitter effects, beat marker nudging, clip reordering, fallback image lyric rendering, and high-fidelity MP4 export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
